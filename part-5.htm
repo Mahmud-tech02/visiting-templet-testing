@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visiting Card Design</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .container{
+            width: 100%;
+            max-width: 1300px;
+            height: 100vh;
+            background: #616060;
+        }
+        .page{
+            width: 480px;
+            height: 280px;
+            background: #ffffff;
+            border-radius: 15px;
+            position: relative;
+            top: 35px;
+            margin-bottom: 35px;
+            left: 400px;
+            overflow: hidden;
+        }
+        .round-1{
+            width: 400px;
+            height: 400px;
+            background: white;
+            border-radius: 50%;
+            position: absolute;
+            top: -55px;
+            left: -130px;
+            box-shadow: 0 0 15px;
+        }
+        .round-2{
+            width: 350px;
+            height: 350px;
+            background: white;
+            border-radius: 50%;
+            position: absolute;
+            top: -30px;
+            left: -145px;
+            box-shadow: 0 0 15px;
+            filter: blur(3px);
+        }
+        .round-3{
+            width: 370px;
+            height: 370px;
+            border-radius: 50%;
+            border:  2px solid #c90404;
+            position: absolute;
+            top: -40px;
+            left: -123px;
+        }
+        .round-4{
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            background: rgb(255, 255, 255);
+            position: absolute;
+            top: -30px;
+            left: -140px;
+        }
+        .round-5{
+            width: 190px;
+            height: 190px;
+            border-radius: 50%;
+            position: absolute;
+            background: white;
+            top: 45px;
+            left: 125px;
+            border: 2px solid #c90404;
+        }
+        .content{
+            position: absolute;
+            top: 30px;
+            left: 25px;
+            color: #c90404;
+        }
+        .content img{
+            width: 70px;
+            position: relative;
+            left: 30px;
+        }
+        .content h2{
+            font-size: 20px;
+        }
+        .content p{
+            font-size: 13px;
+            position: absolute;
+            left: 20px;
+            color: black;
+        }
+        .main-content{
+            position: absolute;
+            color: #000;
+            top: 115px;
+            left: 30px;
+        }
+        .main-content h2{
+            font-size: 22px;
+        }
+        .main-content p{
+            font-size: 14px;
+        }
+        .icon{
+            position: relative;
+            font-size: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            top: -200px;
+            left: 600px;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #ffffff;
+            border: 2px solid #c90404;
+        }
+        .i-1{
+            position: absolute;
+            left: 610px;
+            top: 405px;
+        }
+        .i-2{
+            position: absolute;
+            left: 625px;
+            top: 470px;
+        }
+        .i-3{
+            position: absolute;
+            left: 615px;
+            top: 535px;
+        }
+        .contact p{
+            font-size: 14px;
+            position: relative;
+            top: -225px;
+            left: 690px;
+            margin-bottom: 35px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="page page-1">
+            <div class="round-1"></div>
+            <div class="round-2"></div>
+            <div class="round-3"></div>
+            <div class="round-4"></div>
+            <div class="round-5">
+                <div class="content">
+                    <img src="logos.png" alt="logo" width="30px">
+                    <h2>BRAND NAME</h2>
+                    <P>TAGLINE HERE</P>
+                </div>
+            </div>
+        </div>
+        <div class="page page-2">
+            <div class="round-1"></div>
+            <div class="round-2"></div>
+            <div class="round-3"></div>
+            <div class="round-4"></div>
+                <div class="main-content">
+                    <h2>Your Name</h2>
+                    <p>Web Developer</p>
+                </div>
+        </div>
+        <div class="icon i-1">
+            <ion-icon name="call-outline"></ion-icon>
+        </div>
+        <div class="icon i-2">
+            <ion-icon name="chatbox-ellipses-outline"></ion-icon>
+        </div>
+        <div class="icon i-3">
+            <ion-icon name="navigate-outline"></ion-icon>
+        </div>
+        <div class="contact">
+            <p>+988 976 xxx xxx8 <br>
+               +988 976 xxx xxx8
+            </p>
+            <p>
+                Your Mail Here 1 <br>
+                Your Mail Here 2
+            </p>
+            <p>
+                Your Web Address Here <br>
+                Your Business Web here
+            </p>
+        </div>
+    </div>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

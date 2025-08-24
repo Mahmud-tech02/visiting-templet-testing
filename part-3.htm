@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visiting Card Design</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .container{
+            width: 100%;
+            height: 100vh;
+            color: white;
+            background: rgb(99, 98, 98);
+        }
+        .page{
+            width: 480px;
+            height: 280px;
+            background: rgb(255, 255, 255);
+            position: relative;
+            top: 30px;
+            left: 400px;
+            margin-bottom: 30px;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        .box-1{
+            width: 250px;
+            height: 250px;
+            background: #018780;
+            border-radius: 30px;
+            transform: rotate(45deg);
+            position: absolute;
+            top: -98px;
+            left: 300px;
+        }
+        .box-2{
+            width: 250px;
+            height: 250px;
+            background: #018780;
+            border-radius: 30px;
+            transform: rotate(45deg);
+            position: absolute;
+            top: 125px;
+            left: 300px;
+        }
+        .box-3{
+            width: 240px;
+            height: 130px;
+            background: #bdd8d3;
+            position: absolute;
+            top: 80px;
+            left: 280px;
+        }
+        .round-1{
+            width: 195px;
+            height: 195px;
+            border-radius: 50%;
+            background: white;
+            position: absolute;
+            top: 42px;
+            left: 185px;
+            z-index: 1;
+        }
+        .round-2{
+            width: 165px;
+            height: 165px;
+            border-radius: 50%;
+            background: #018780;
+            position: absolute;
+            top: 57px;
+            left: 200px;
+            box-shadow: 0 0 8px black;
+            z-index: 999;
+        }
+        .r-content{
+            position: absolute;
+            top: 50px;
+        }
+        .r-content img{
+            width: 100px;
+            position: absolute;
+            left: 30px;
+            top: -10px;
+        }
+        .r-content h2{
+            font-size: 20px;
+            position: relative;
+            left: 13px;
+            top: 35px;
+            
+        }
+        .r-content p{
+            font-size: 8px;
+            position: absolute;
+            top: 60px;
+            left: 35px;
+        }
+        .left-footer{
+            position: relative;
+            top: 230px;
+            left: 50px;
+            color: black;
+        }
+        .left-footer .icon{
+            color: #018780;
+            font-size: 18px;
+            position: absolute;
+            left: -25px;
+        }
+        .group-2{
+        transform: scaleX(-1);
+        }
+        .page-2 .round-2{
+            position: absolute;
+            left: 115px;
+        }
+        .right-side{
+            position: relative;
+            top: 20px;
+            left: 320px;
+            color: black;
+        }
+        .right-side h2{
+            font-size: 20px;
+        }
+        .title{
+            font-size: 11px;
+            font-weight: 500;
+        }
+        .line{
+            width: 18px;
+            height: 3px;
+            background-color: #018780;
+            position: absolute;
+            top: 30px;
+            left: 115px;
+        }
+        .h-line{
+            width: 2px;
+            height: 30px;
+            background: black;
+            position: absolute;
+            top: 3px;
+            left: 131px;
+        }
+        .right-side p{
+            font-size: 13px;
+            position: ;
+            margin-bottom: 10px;
+            left: 30px;
+        }
+        .logos{
+            position: relative;
+            left: 40px;
+            width: 22px;
+            height: 22px;
+            align-content: center;
+            text-align: center;
+            font-size: 15px;
+            background-color: #018780;
+            color: white;
+            border-radius: 50%;
+        }
+        .lines{
+            width: 100px;
+            height: 2px;
+            background: #018780;
+            border-radius: 0 20px 0 20px;
+            position: relative;
+            top: 8px;
+            left: -38px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="page page-1">
+            <div class="left-footer">
+                <div class="icon">
+                    <ion-icon name="globe-outline"></ion-icon>
+                </div>
+                <p>www.yourwebsite.com</p>
+            </div>
+            <div class="round-2">
+                <div class="r-content">
+                    <img src="logo.svg" alt="">
+                    <h2>BRAND NAME</h2>
+                    <p>BRAND TAGLINE HERE</p>
+                </div>
+            </div>
+            <div class="group-1">
+                <div class="round-1"></div>
+                <div class="box-1"></div>
+                <div class="box-2"></div>
+                <div class="box-3"></div>
+            </div>
+        </div>
+        <div class="page page-2">
+            <div class="group-2">
+                <div class="round-1"></div>
+                <div class="box-1"></div>
+                <div class="box-2"></div>
+                <div class="box-3"></div>
+            </div>
+            <div class="round-2">
+                <div class="r-content">
+                    <img src="logo.svg" alt="">
+                    <h2>BRAND NAME</h2>
+                    <p>BRAND TAGLINE HERE</p>
+                </div>
+            </div>
+            <div class="right-side">
+                <h2>YOUR NAME</h2>
+                <P class="title">WEB DEVELOPER</P>
+                <div class="line"></div>
+                <div class="h-line"></div>
+                <div class="contact">
+                    <div class="logos">
+                        <div class="lines"></div>
+                        <ion-icon name="phone-portrait-outline"></ion-icon>
+                    </div>
+                    <p>+001 723 xxx xx4 <br>
+                       +001 723 xxx xx4
+                    </p>
+                </div>
+                <div class="contact">
+                    <div class="logos">
+                        <div class="lines"></div>
+                        <ion-icon name="globe-outline"></ion-icon>
+                    </div>
+                    <p>mail address here <br>
+                       web address here
+                    </p>
+                </div>
+                <div class="contact">
+                    <div class="logos">
+                        <div class="lines"></div>
+                        <ion-icon name="home-outline"></ion-icon>
+                    </div>
+                    <p>Your Stueet Adderss <br>
+                        here city: 1032
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visiting card design</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        :root{
+            --fast: #f10059;
+            --sec: #c41e71;
+        }
+        .conatiner{
+            width: 100%;
+            height: 100vh;
+            color: #fff;
+            background: rgb(101, 101, 101);
+        }
+        .page{
+            width: 480px;
+            height: 280px;
+            background: #ffffff;
+            border-radius: 15px;
+            position: relative;
+            left: 400px;
+            top: 35px;
+            margin-bottom: 35px;
+        }
+        .box-1{
+            width: 230px;
+            height: 100px;
+            background: #f10059;
+            border-top-right-radius: 90px;
+            position: absolute;
+            top: 40px;
+        }
+        .box-2{
+            width: 230px;
+            height: 100px;
+            background: #c41e71;
+            border-bottom-right-radius: 90px;
+            position: absolute;
+            top: 140px;
+        }
+        .u-round{
+            width: 190px;
+            height: 190px;
+            border-radius: 50%;
+            background: #fff;
+            position: absolute;
+            top: 45px;
+            left: 75px;
+            z-index: 99;
+            box-shadow: 0 0 5px black;
+        }
+        .round{
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: #f10059;
+        }
+        .content{
+            position: relative;
+            top: 40px;
+            left: 18px;
+        }
+        .content img{
+            position: relative;
+            left: 15px;
+        }
+        .content h2{
+            font-size: 20px;
+            margin-bottom: 3px;
+        }
+        .content p{
+            font-size: 12px;
+            position: absolute;
+            left: 6px;
+        }
+        .right-side{
+            position: relative;
+            top: 40px;
+            left: 300px;
+            color: black;
+        }
+        .right-side h2{
+            font-size: 22px;
+        }
+        .title{
+            font-size: 13px;
+            position: absolute;
+            left: 45px;
+        }
+        .line{
+            width: 40px;
+            height: 2px;
+            background: black;
+            position: absolute;
+            top: 33px;
+        }
+        .point{
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #f10059;
+            position: absolute;
+            top: 30px;
+            left: 35px;
+        }
+        .icon{
+            display: flex;
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            justify-content: center;
+            align-items: center;
+            font-size: 15px;
+            position: relative;
+            left: -20px;
+            border: 1px solid #f10059;
+            top: 47px;
+        }
+        .jog{
+            position: relative;
+            left: 20px;
+            top: 20px;
+            font-size: 12px;
+        }
+        .group{
+            position: relative;
+            left: 70px;
+            top: 0;
+        }
+        .boxi-1{
+            width: 270px;
+            height: 100px;
+            background: #c41e71;
+            border-bottom-right-radius: 60px;
+            border-top-right-radius: 60px;
+            position: absolute;
+            top: 147px;
+        }
+        .boxi-2{
+            width: 270px;
+            height: 100px;
+            background: #f10059;
+            border-bottom-left-radius: 60px;
+            border-top-left-radius: 60px;
+            position: absolute;
+            top: 33px;
+            left: 210px;
+        }
+        .footer{
+            color: black;
+            position: absolute;
+            left: 290px;
+            top: 245px;
+        }
+        .footer p{
+            font-size: 14px;
+            font-style: italic;
+        }
+        .footer .iocn{
+            font-size: 22px;
+            position: absolute;
+            top: -3px;
+            left: 145px;
+        }
+    </style>
+</head>
+<body>
+    <div class="conatiner">
+        <div class="page page-1">
+            <div class="box-1"></div>
+            <div class="box-2"></div>
+            <div class="u-round">
+                <div class="round r-1">
+                    <div class="content">
+                        <img src="logo.svg" alt="logo" width="100px">
+                        <h2>BRAND NAME</h2>
+                        <P>YOUR SLOGAN HERE</P>
+                    </div>
+                </div>
+            </div>
+            <div class="right-side">
+                <h2>YOUR NAME</h2>
+                <P class="title">Web Developer</P>
+                <div class="line"></div>
+                <div class="point"></div>
+                <div class="contact">
+                    <div class="icon">
+                        <ion-icon name="call-outline"></ion-icon>
+                    </div>
+                    <p class="jog">
+                        +988 875 xxx xx9 <br>
+                        +988 875 xxx xx9
+                    </p>
+                    <div class="icon">
+                        <ion-icon name="globe-outline"></ion-icon>
+                    </div>
+                    <p class="jog">
+                        mail address here <br>
+                        web adderss here
+                    </p>
+                    <div class="icon">
+                        <ion-icon name="location-outline"></ion-icon>
+                    </div>
+                    <p class="jog">
+                        Your Street Adderss <br>
+                        Here City:3262
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="page page-2">
+            <div class="boxi-1"></div>
+            <div class="boxi-2"></div>
+            <div class="group">
+                <div class="u-round">
+                    <div class="round r-2">
+                        <div class="content">
+                            <img src="logo.svg" alt="logo" width="100px">
+                            <h2>BRAND NAME</h2>
+                            <P>YOUR SLOGAN HERE</P>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="iocn">
+                    <ion-icon name="globe-outline"></ion-icon>
+                </div>
+                <p>www.yourwebsite.com</p>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

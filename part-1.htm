@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visiting card design</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        :root{
+            --clr: rgb(255, 153, 0);
+        }
+        .container{
+            width: 100%;
+            height: 100vh;
+            position: relative;
+            background: rgb(112, 111, 111);
+            color: rgb(226, 224, 224);
+        }
+        .page{
+            width: 500px;
+            height: 280px;
+            background: black;
+            border-radius: 15px;
+            position: relative;
+            margin-top: 30px;
+            left: 400px;
+        }
+        .horizontal-line{
+            position: absolute;
+            top: 120px;
+            width: 100%;
+            height: 40px;
+            background: var(--clr);
+        }
+        .circle{
+            position: absolute;
+            width: 230px;
+            height: 230px;
+            border-radius: 50%;
+            background: var(--clr);
+            top: 25px;
+            left: 220px;
+        }
+        .hori-1::after{
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 40px;
+            top: -40px;
+            left: 188px;
+            background: transparent;
+            border-bottom-right-radius: 25px;
+            box-shadow: 0 10px 0 0 var(--clr);
+        }
+        .hori-1::before{
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 40px;
+            top: 40px;
+            left: 188px;
+            background: transparent;
+            border-top-right-radius: 25px;
+            box-shadow: 0 -10px 0 0 var(--clr);
+        }
+        .boxi::after{
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 40px;
+            top: 80px;
+            left: 440px;
+            background: transparent;
+            border-bottom-left-radius: 25px;
+            box-shadow: 0 10px 0 0 var(--clr);
+        }
+        .boxi::before{
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 40px;
+            top: 160px;
+            left: 440px;
+            background: transparent;
+            border-top-left-radius: 25px;
+            box-shadow: 0 -10px 0 0 var(--clr);
+        }
+        .circla{
+            width: 200px;
+            height: 200px;
+            background: black;
+            border-radius: 50%;
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            box-shadow: 0 0 10px black;
+        }
+        .hori-1 p{
+            font-size: 15px;
+            position: absolute;
+            top: 10px;
+            left: 40px;
+        }
+        .circla img{
+            width: 120px;
+            position: absolute;
+            top: 30px;
+            left: 40px;
+        }
+        .circla h3{
+            position: relative;
+            font-size: 22px;
+            top: 95px;
+            left: 18px;
+        }
+        .circla p{
+            font-size: 15px;
+            position: absolute;
+            top: 123px;
+            left: 65px;
+        }
+        .ho-2{
+            position: absolute;
+            top: 240px;
+            border-bottom-left-radius: 15px;
+            border-bottom-right-radius: 15px;
+        }
+        .box-shape{
+            width: 170px;
+            height: 160px;
+            background: var(--clr);
+            position: absolute;
+            top: 110px;
+            left: 248px;
+        }
+        .ho-2::before{
+            content: '';
+            position: absolute;
+            width: 50px;
+            height: 50px;
+            background: transparent;
+            top: -50px;
+            left: 188px;
+            border-bottom-right-radius: 25px;
+            border-top-right-radius: 15px;
+            box-shadow: 15px 10px 0 0 var(--clr);
+        }
+        .ho-2::after{
+            content: '';
+            position: absolute;
+            width: 50px;
+            height: 50px;
+            background: transparent;
+            top: -50px;
+            left: 430px;
+            border-bottom-left-radius: 25px;
+            border-top-left-radius: 15px;
+            box-shadow: -17px 14px 0 0 var(--clr);
+        }
+        .header-content{
+            position: relative;
+            top: 20px;
+            left: 15px;
+        }
+        .header-content h1{
+            font-size: 23px;
+        }
+        .header-content p{
+            font-size: 14px;
+            color: var(--clr);
+        }
+        .line{
+            width: 70px;
+            height: 2px;
+            background: white;
+            position: absolute;
+            top: 35px;
+            left: 107px;
+        }
+        .point{
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: white;
+            position: absolute;
+            top: 31px;
+            left: 100px;
+        }
+        .icon{
+            position: absolute;
+            left: 15px;
+            line-height: 100px;
+            color: var(--clr);
+            font-weight: 400;
+        }
+        .H-line{
+            width: 2px;
+            height: 18px;
+            background: var(--clr);
+            position: absolute;
+            left: 40px;
+        }
+        .h-1{
+            position: absolute;
+            top: 80px;
+        }
+        .h-2{position: absolute;
+            top: 120px;
+        }
+        .h-3{
+            position: absolute;
+            top: 160px;
+        }
+        .h-4{
+            position: absolute;
+            top: 200px;
+        }
+        .contact{
+            margin-bottom: 8px;
+        }
+        .contact p{
+            font-size: 10px;
+            position: relative;
+            top: 29px;
+            left: 50px;
+            line-height: 15px;
+        }
+        .ll{
+            position: relative;
+            top: 62px;
+            left: 40px;
+        }
+        .v-line1{
+            position: absolute;
+            left: 50px;
+            width: 50px;
+            height: 2px;
+            background: var(--clr);
+        }
+        .v-line2{
+            width: 50px;
+            height: 2px;
+            background: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- page-1 -->
+        <div class="page page-1">
+            <div class="horizontal-line hori-1">
+                <p>Yourwebsite.com</p>
+            </div>
+            <div class="circle">
+                <div class="circla">
+                    <img src="logo.svg" alt="logo" width="80px">
+                    <h3>Company Name</h3>
+                    <p>Tagline Here</p>
+                </div>
+            </div>
+            <div class="boxi"></div>
+        </div>
+
+        <!-- page-2 -->
+        <div class="page page-2">
+            <div class="right-side">
+                <div class="header-content">
+                    <h1>Your Name Here</h1>
+                    <p>Web Developer</p>
+                    <div class="line"></div>
+                    <div class="point"></div>
+                </div>
+
+                <div class="contact">
+                    <div class="icon">
+                        <ion-icon name="call-outline"></ion-icon>
+                    </div>
+                    <div class="H-line h-1"></div>
+                    <div class="ll">
+                        <div class="v-line1"></div>
+                        <div class="v-line2"></div>
+                    </div>
+                    <p>Phone</p>
+                    <p>+00563 9xxx xxx7</p>
+                </div>
+                <div class="contact">
+                    <div class="icon">
+                        <ion-icon name="mail-unread-outline"></ion-icon>
+                    </div>
+                    <div class="H-line h-2"></div>
+                    <div class="ll">
+                        <div class="v-line1"></div>
+                        <div class="v-line2"></div>
+                    </div>
+                    <p>Email</p>
+                    <p>your-email@gmail.com</p>
+                </div>
+                <div class="contact">
+                    <div class="icon">
+                        <ion-icon name="location-outline"></ion-icon>
+                    </div>
+                    <div class="H-line h-3"></div>
+                    <div class="ll">
+                        <div class="v-line1"></div>
+                        <div class="v-line2"></div>
+                    </div>
+                    <p>Location</p>
+                    <p>Address Here, City.1334</p>
+                </div>
+                <div class="contact">
+                    <div class="icon">
+                        <ion-icon name="globe-outline"></ion-icon>
+                    </div>
+                    <div class="H-line h-4"></div>
+                    <div class="ll">
+                        <div class="v-line1"></div>
+                        <div class="v-line2"></div>
+                    </div>
+                    <p>Website</p>
+                    <p>www.yourwebsite.com</p>
+                </div>
+            </div>
+
+                <div class="horizontal-line ho-2"></div>
+                <div class="box-shape"></div>
+                <div class="circle">
+                    <div class="circla">
+                        <img src="logo.svg" alt="logo" width="80px">
+                        <h3>Company Name</h3>
+                        <p>Tagline Here</p>
+                    </div>
+                </div>
+        </div>
+    </div>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
